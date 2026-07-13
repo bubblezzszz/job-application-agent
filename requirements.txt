@@ -1,0 +1,6 @@
+anthropic
+python-dotenv
+flask
+python-jobspy
+pandas
+playwright

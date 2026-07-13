@@ -1,0 +1,19 @@
+# Secrets & personal data — never commit
+.env
+config.py
+
+# Runtime state
+*.db
+*.log
+*.png
+__jobs.json
+
+# Browser profiles (logged-in sessions, saved credentials)
+browser_profile/
+chrome_debug_profile/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
